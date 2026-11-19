@@ -1,8 +1,8 @@
 {
-  "version": "0.19.3",
-  "url": "https://github.com/achalp/maali-releases/releases/download/v0.19.3/maali-maali-v2.bin",
-  "sha256": "68ef218d2e04dfa42d8ab496225cc23ddd3e4cecfc420482f6fe9f21a604ba88",
+  "version": "0.20.0",
+  "url": "https://github.com/achalp/maali-releases/releases/download/v0.20.0/maali-maali-v2.bin",
+  "sha256": "65f31023ff8c1943f15b105b20d0abee7de2b8f3cd4e9bc335b9a7218e162279",
   "board": "maali-v2",
   "min_version": "0.1.0",
-  "notes": "Maali 0.19.3"
+  "notes": "Maali 0.20.0"
 }

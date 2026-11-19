@@ -1,8 +1,8 @@
 {
-  "version": "0.19.3",
-  "url": "https://github.com/achalp/maali-releases/releases/download/v0.19.3/maali-waveshare-8ch.bin",
-  "sha256": "6909ab4d7d9227bd52c05b5151bcef6e85b9598e9e7b0118ed5d131bfdae93f6",
+  "version": "0.20.0",
+  "url": "https://github.com/achalp/maali-releases/releases/download/v0.20.0/maali-waveshare-8ch.bin",
+  "sha256": "b6b7d5d462c8c9806249b0111023cfa97efd87c5d409d0392ff922e14c63ab77",
   "board": "waveshare-8ch",
   "min_version": "0.1.0",
-  "notes": "Maali 0.19.3"
+  "notes": "Maali 0.20.0"
 }
